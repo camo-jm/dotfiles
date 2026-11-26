@@ -64,9 +64,17 @@
       "rev": "4e2dec4e6a99bc31f8b2b4e6259efbb7f0fb57b8",
       "src": "https://github.com/phrmendes/todotxt.nvim"
     },
+    "typstwriter.nvim": {
+      "rev": "e7491853c1f743fda8372b7f0905cf9d3f47187e",
+      "src": "https://github.com/gl1tchc0d3r/typstwriter.nvim"
+    },
     "vim-doge": {
       "rev": "03a84072ef21b205237c77986c78914395d646c3",
       "src": "https://github.com/kkoomen/vim-doge"
+    },
+    "vim-visual-multi": {
+      "rev": "a6975e7c1ee157615bbc80fc25e4392f71c344d4",
+      "src": "https://github.com/mg979/vim-visual-multi"
     },
     "vimwiki": {
       "rev": "a54a3002e229c4b43d69ced170ff77663a5b2c40",

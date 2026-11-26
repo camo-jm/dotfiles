@@ -5,16 +5,16 @@ alias ...='cd ../..'
 alias ..='cd ..'
 alias grep='grep --color=auto'
 alias l='eza -l --color=always --group-directories-first --icons'
-alias la='eza -l --color=always --group-directories-first --icons -a'
-alias vi='nvim'
+alias v='nvim'
 alias wget='wget -c'
 alias fetch='fastfetch --file-raw ~/dotfiles/fastfetch/.config/fastfetch/lucario'
+alias ai='docker exec -it ollama ollama'
 
 HISTSIZE=10000
 SAVEHIST=20000
 HISTTIMEFORMAT='%F %T '
 HISTFILE=~/.zsh_history
-HISTIGNORE="ls:eza:cd:pwd:exit"
+HISTIGNORE="ls:eza:cd:pwd:exit:l"
 export HISTCONTROL=ignoreboth:erasedups
 HISTCONTROL=erasedups
 HISTCONTROL=ignoredups
@@ -32,13 +32,7 @@ export PATH="$HOME/bin:$HOME/.local/bin:$HOME/.cargo/bin:$PATH"
 export TERM="foot"
 export __GL_THREADED_OPTIMIZATIONS=0
 
-function ai() {
-  local cmd=$1
-  shift
-  command docker exec -it ollama ollama "$cmd" "$@"
-}
-
-function co() {
+function c() {
 	local file=$1
 	shift
 	local -a flags=(\
@@ -57,3 +51,11 @@ function lf()
 	fi
 	rm -f -- "$tmp"
 }
+
+function sc()
+{
+  local name=$1
+  shift
+  command sh ~/dotfiles/scripts/ "$name" "$@"
+}
+# [[ $- == *i* ]] && source /usr/share/blesh/ble.sh

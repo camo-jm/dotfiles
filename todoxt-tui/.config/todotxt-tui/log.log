@@ -100,3 +100,933 @@
 2026-10-25T05:20:34.725904047-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
 2026-10-25T05:20:37.336420756-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
 2026-10-25T10:14:29.373820853-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T10:55:36.007402714-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-10-25T10:55:36.007554794-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T11:13:43.467967831-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 2.
+2026-10-25T11:13:43.468127825-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T11:13:54.596418421-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T11:13:55.195830760-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T11:13:55.236511233-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T11:13:55.276351029-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T11:13:55.316808401-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T11:13:55.356163673-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T11:13:55.396988365-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T11:13:55.435892758-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T11:13:55.476608553-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T11:13:55.516032793-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T11:13:56.136376409-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-25T13:32:05.460596917-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-25T13:32:05.460754768-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T08:39:02.656230304-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-28T08:39:02.657448370-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-28T08:39:02.657594809-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-10-28T08:39:02.663255746-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-10-28T08:39:06.484658717-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-28T08:39:06.484756572-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-28T08:39:06.484775863-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-10-28T08:39:06.491154372-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-10-28T08:39:15.714443084-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:12:57.983296741-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-28T09:12:57.983436554-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-28T09:12:57.983465257-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-10-28T09:12:57.989391605-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:06.561125927-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:07.763756344-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 13, index: 10
+2026-10-28T09:13:07.763895320-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:08.331266766-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:08.932263461-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:08.971035319-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:09.010606460-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:09.051047141-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:09.091958242-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:09.131024185-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:09.171252911-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:09.210650649-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:09.251033645-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:09.291405746-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:13:09.330846433-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:15:55.618060771-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 13, index: 4
+2026-10-28T09:15:55.618193322-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:16:01.919644720-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:16:06.507708747-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:16:06.650405600-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:16:06.791681894-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:16:06.932621433-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:16:15.672731953-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 5.
+2026-10-28T09:16:15.672861222-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:16:49.391354297-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-10-28T09:16:49.391481680-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:17:05.271159372-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:17:06.391912699-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:17:06.510098665-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:17:10.154395404-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:19:03.769377398-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:19:05.197427384-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 9.
+2026-10-28T09:19:05.197513940-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:19:46.953772041-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:19:59.062170787-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:01.161895591-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-28T09:21:01.161992402-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-28T09:21:01.162012449-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-10-28T09:21:01.168507669-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:34.804076785-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:44.848540203-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:44.848739827-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:44.997524234-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:44.997634314-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:45.161495172-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:45.161587650-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:45.337412994-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:45.337551082-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:45.506347836-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:45.506464760-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:45.671723261-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:45.671829708-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:45.846551186-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:45.846670415-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:46.025911766-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:46.026018214-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:46.204079199-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:46.204195216-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:46.385419233-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:46.385575691-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:46.567143776-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:46.567232133-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:46.748415359-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:46.748544577-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:46.927720953-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:46.927844443-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:47.106355326-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:47.106497535-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:47.281180332-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:47.281571266-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:47.454471353-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:47.454576264-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:47.634202007-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:47.634329408-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:48.100805497-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:48.100910338-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:48.252638889-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:21:48.252748758-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:49.324429512-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-10-28T09:21:49.324566413-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:49.514345004-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-10-28T09:21:49.514463325-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:49.694984660-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-10-28T09:21:49.695863406-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:49.903018214-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-10-28T09:21:49.903136954-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:50.109237918-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-10-28T09:21:50.109348137-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:50.743438477-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-10-28T09:21:50.743535704-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:21:50.898100439-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-10-28T09:21:50.898207166-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:22:47.242089504-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:22:51.565287472-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:24:07.670365856-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:29.364247861-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:44.319744841-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:45.600646611-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:46.200031622-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:46.240384650-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:46.280767781-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:47.951209487-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:48.551141283-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:48.591452681-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:48.630815546-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:48.671339545-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:48.711766812-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:48.751344443-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:48.790518382-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:48.830991327-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:48.871473700-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:48.910634230-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:49.095169010-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:50.624389280-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:51.223701146-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:51.263928238-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:51.304278462-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:51.344942141-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:51.384008516-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:51.424278142-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:51.463899768-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:51.504091449-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:51.544391387-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:51.759281457-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:53.288692402-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:53.524428749-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:54.579711056-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:55.386345446-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 0
+2026-10-28T09:26:55.386436451-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:55.740750783-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 1
+2026-10-28T09:26:55.740845-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:58.283372889-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:58.433925346-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:58.594060289-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:58.729231014-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:58.876932633-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:59.001395638-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:59.145256950-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:26:59.272473217-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:00.248660705-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:01.751097914-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:02.350291416-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:02.390647276-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:02.430608594-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:02.471121111-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:02.510490793-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:02.550712974-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:02.591210265-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:02.968921560-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:18.195489509-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 2
+2026-10-28T09:27:18.195620604-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:18.794792858-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 3
+2026-10-28T09:27:18.794901533-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:18.835484492-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 4
+2026-10-28T09:27:18.835636610-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:18.874933417-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 5
+2026-10-28T09:27:18.875070379-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:18.915382698-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 6
+2026-10-28T09:27:18.915536003-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:18.954833928-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 7
+2026-10-28T09:27:18.954981296-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:18.995144222-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 8
+2026-10-28T09:27:18.995950555-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:19.035665649-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 9
+2026-10-28T09:27:19.035812039-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:19.075294138-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 10
+2026-10-28T09:27:19.075425581-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:19.114554696-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 11
+2026-10-28T09:27:19.114692425-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:19.154916671-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 12
+2026-10-28T09:27:19.155045461-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:27:19.195350376-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 13
+2026-10-28T09:27:19.234536551-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 13
+2026-10-28T09:27:19.275060771-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 14, index: 13
+2026-10-28T09:30:48.205794252-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:30:56.528125892-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:02.832530788-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:04.147394079-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 5, index: 2
+2026-10-28T09:31:04.147568760-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:04.298479500-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 5, index: 3
+2026-10-28T09:31:04.298649292-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:05.206207418-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:05.805441065-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:05.847112325-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:15.457638757-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:17.336716056-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:17.936049246-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:17.976861542-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:18.280091362-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:22.853931672-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:47.878573421-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-28T09:31:47.878724214-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:31:48.206803277-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-10-28T09:31:48.301074092-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-10-28T09:31:48.437494238-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-10-28T09:31:50.703440007-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-10-28T09:31:50.843836461-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-10-28T09:32:05.407858820-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-10-28T09:32:05.554176980-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-10-28T09:32:05.685653995-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-10-28T09:32:17.107349836-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:32:28.853240521-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-28T09:32:34.839303825-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 4, index: 0
+2026-10-28T09:32:34.839513704-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-29T11:59:53.777769877-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-29T11:59:53.778578649-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-29T11:59:53.778685219-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-10-29T11:59:53.784142561-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-10-29T15:59:59.431972716-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-29T16:00:06.328245775-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 12.
+2026-10-29T16:00:06.328341122-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-29T16:00:08.404406713-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-29T16:00:08.404495912-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-31T13:38:23.445633391-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-31T13:38:23.446528247-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-31T13:38:23.446652292-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-10-31T13:38:23.452905525-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-10-31T13:38:48.721983619-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-31T13:38:58.194510940-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-31T13:39:08.505762162-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 49.
+2026-10-31T13:39:08.505922594-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-10-31T13:39:14.095308733-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-31T13:39:14.095418319-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-10-31T13:39:14.095438923-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-10-31T13:39:14.101512861-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-10-31T13:39:17.400538247-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-10-31T13:39:17.400697142-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-01T15:21:00.730445783-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-01T15:21:00.733870697-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-01T15:21:00.733906248-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-01T15:21:00.738854099-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-02T04:08:18.049198425-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-02T04:08:18.079674258-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-02T04:08:18.079727599-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-02T04:08:18.085870437-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-02T04:08:52.166433538-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-02T04:08:52.198797246-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-02T04:08:52.198910881-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-02T04:08:52.198927424-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-02T06:10:30.927598921-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-02T06:10:58.208535888-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 2.
+2026-11-02T06:10:58.208698-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-02T06:10:58.209685893-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-02T06:10:58.209754551-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-02T06:10:58.209769777-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-03T12:39:18.980329081-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-03T12:39:18.980442809-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-03T12:39:18.980462382-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-03T12:39:18.984783001-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-03T13:02:11.103788175-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-03T13:02:11.106352643-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T13:02:13.675806799-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T13:02:27.708078823-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T13:02:42.681490482-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T13:02:52.560609248-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T13:03:01.221644384-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T13:04:55.228781054-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-03T13:04:55.228966394-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T17:46:55.734127990-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T17:47:16.844885398-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 2.
+2026-11-03T17:47:16.845057385-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T17:47:57.191498176-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T17:48:29.488101467-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T17:48:30.949279480-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T17:48:31.064330282-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-03T17:48:31.244376179-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-04T12:19:27.486286528-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-04T12:19:38.465525491-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-04T12:19:38.465653790-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-04T12:19:38.465679282-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-04T12:19:38.471629285-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-04T12:19:41.733368448-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-04T12:19:41.733599972-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-05T11:26:53.986849302-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-05T11:26:53.987677907-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-05T11:26:53.987795032-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-05T11:26:53.995132206-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-05T11:27:10.975006916-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-05T11:27:10.975131863-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-05T11:27:10.975155191-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-05T11:27:10.979381606-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-07T19:50:10.309663365-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-07T19:50:10.310478991-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-07T19:50:10.310593254-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-07T19:50:10.316178037-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-08T12:07:35.168299524-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-08T12:07:35.169167625-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-08T12:07:35.169282060-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-08T12:07:35.175005761-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-08T12:34:11.565394266-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T13:33:57.169814818-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-08T13:33:57.169891846-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-08T13:33:57.169906592-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-08T13:33:57.174296224-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:57:47.226468671-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:57:57.860805260-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:05.487388083-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:13.461505883-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:15.409567213-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.009401557-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.049858210-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.089828-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.129261624-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.169617651-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.208637874-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.249636139-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.288975840-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.329519643-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.368527436-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.409120959-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.449550379-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.488698044-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.529095410-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:16.570331801-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:21.421817428-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:22.021679621-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:22.062008728-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:22.101557608-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:22.141693212-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:28.182690153-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 17, index: 1
+2026-11-08T15:58:28.182788965-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:58:42.622844286-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T15:59:13.639530570-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T16:00:23.015404576-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T16:01:22.888264436-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-11-08T16:01:22.888402287-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T16:01:23.945543975-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-11-08T16:01:23.945666462-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T16:01:33.432281767-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-08T16:01:33.432345665-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T16:01:35.853392014-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-08T16:01:35.853504725-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T16:01:35.984884944-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-08T16:01:35.984998702-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T16:01:36.118356672-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-08T16:01:36.118443824-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T16:01:49.315576027-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-08T19:51:21.229703102-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 3.
+2026-11-08T19:51:21.233682309-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-09T13:11:21.396804400-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-09T13:11:21.396865858-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-09T13:11:21.396880315-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-09T13:11:21.399826117-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-09T13:49:04.944163843-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-09T13:49:04.944241992-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-09T13:49:04.944262525-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-09T13:49:04.948661184-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-09T13:49:37.818608034-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-09T13:49:46.070134522-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-09T13:49:46.070710622-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-09T13:49:50.325739674-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-09T14:06:29.056629882-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-09T14:06:29.056746862-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-09T14:06:29.056761109-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-09T14:06:29.060882298-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-10T13:09:29.697218568-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-10T13:09:29.698606680-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-10T13:09:29.698788618-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-10T13:09:29.705664293-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:10.096328874-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-10T14:47:10.096433321-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-10T14:47:10.096460917-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-10T14:47:10.102709364-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:18.751793868-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 1
+2026-11-10T14:47:18.751985435-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:18.879009648-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 2
+2026-11-10T14:47:18.879139037-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:18.987047767-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 3
+2026-11-10T14:47:18.987635814-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:21.181582604-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 5
+2026-11-10T14:47:21.182163385-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:22.179436266-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:22.490876909-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 5
+2026-11-10T14:47:22.491034383-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:22.590972724-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:22.670651556-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 5
+2026-11-10T14:47:22.670783320-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:22.745648855-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:22.828209586-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 5
+2026-11-10T14:47:22.828342328-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:22.889133783-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:22.973881963-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 5
+2026-11-10T14:47:22.974007020-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:23.041346011-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:23.135607116-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 5
+2026-11-10T14:47:23.135736504-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:23.181138895-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:23.296704748-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 5
+2026-11-10T14:47:23.296856703-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:23.482830963-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:24.299702735-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 5
+2026-11-10T14:47:24.299846725-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:26.376458547-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 5
+2026-11-10T14:47:26.376599603-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:28.879842568-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 0
+2026-11-10T14:47:28.879987536-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:28.994752957-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 1
+2026-11-10T14:47:28.994899393-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:29.206171218-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 2
+2026-11-10T14:47:29.206331626-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:29.375978759-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 3
+2026-11-10T14:47:29.376094314-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:30.593579722-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 4
+2026-11-10T14:47:30.593722315-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:32.637591819-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 5
+2026-11-10T14:47:32.637747197-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:36.013123228-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 0
+2026-11-10T14:47:36.013283078-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:47:36.105556828-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 7, index: 1
+2026-11-10T14:47:36.105692714-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:48:03.481102217-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:48:09.722502047-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:34.529083851-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:39.876229659-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:44.175410417-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:44.743186834-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 8, index: 0
+2026-11-10T14:50:44.743300578-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:44.905925158-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 8, index: 1
+2026-11-10T14:50:44.906479283-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:45.040313067-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 8, index: 2
+2026-11-10T14:50:45.040376957-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:45.210167427-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 8, index: 3
+2026-11-10T14:50:45.210287037-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:45.304920427-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 8, index: 4
+2026-11-10T14:50:45.305006939-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:45.431232948-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 8, index: 5
+2026-11-10T14:50:45.431562590-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:45.546410544-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 8, index: 6
+2026-11-10T14:50:45.546497406-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:54.386476782-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:57.177761254-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 9, index: 1
+2026-11-10T14:50:57.178350255-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:57.777450956-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 9, index: 2
+2026-11-10T14:50:57.777575879-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:57.817676451-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 9, index: 3
+2026-11-10T14:50:57.817814362-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:57.858279158-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 9, index: 4
+2026-11-10T14:50:57.858417697-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:57.897582433-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 9, index: 5
+2026-11-10T14:50:57.898128140-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:57.938302451-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 9, index: 6
+2026-11-10T14:50:57.938526669-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:57.977606144-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 9, index: 7
+2026-11-10T14:50:57.977740982-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:50:58.017859076-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 9, index: 8
+2026-11-10T14:50:58.057181775-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 9, index: 8
+2026-11-10T14:50:58.097480396-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 9, index: 8
+2026-11-10T14:51:05.574175015-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:51:05.699685678-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:51:05.814600095-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T14:51:05.929565278-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T15:01:16.395567557-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T15:33:35.464086425-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-10T15:37:10.814839865-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-10T15:37:10.814958525-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-10T15:37:10.814978081-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-10T15:37:10.823544323-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:42:30.510215100-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-11T16:42:30.512622646-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:42:30.715687746-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-11T16:42:30.715864308-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:42:52.202148343-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:44:09.416332760-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:44:13.451257590-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 8, index: 5
+2026-11-11T16:44:13.451406564-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:44:16.026867979-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 8, index: 5
+2026-11-11T16:44:16.027002356-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:44:16.162140591-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 8, index: 6
+2026-11-11T16:44:16.162264562-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:44:19.034487609-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:44:19.163748097-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:44:19.279080008-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:44:29.621610009-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:44:35.507519881-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:44:40.973627389-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:44:48.805502771-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:45:01.356956550-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:45:01.956588388-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:45:01.996720524-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:45:02.037174565-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:45:02.605515017-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:45:03.750927718-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 8, index: 2
+2026-11-11T16:45:03.751503570-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:45:03.854983953-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 8, index: 3
+2026-11-11T16:45:03.855121892-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:45:08.312417392-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:45:24.291060237-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 57.
+2026-11-11T16:45:24.291219548-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:45:40.399154566-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 43.
+2026-11-11T16:45:40.399313755-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:00.289267697-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 35.
+2026-11-11T16:46:00.289481665-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:17.761548817-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:30.796542559-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:42.542988127-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:43.142278804-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:43.182597352-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:43.222885451-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:43.262287103-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:43.302712432-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:43.343289588-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:46.438155382-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 57, index: 19
+2026-11-11T16:46:46.438309792-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:46.582410512-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 57, index: 20
+2026-11-11T16:46:46.582540549-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:46.666425850-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 57, index: 21
+2026-11-11T16:46:46.667210683-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:46.806957105-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 57, index: 22
+2026-11-11T16:46:46.807051945-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:46.982540845-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 57, index: 23
+2026-11-11T16:46:46.982656146-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:47.116100599-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 57, index: 24
+2026-11-11T16:46:47.116230288-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:47.239893723-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 57, index: 25
+2026-11-11T16:46:47.240029696-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:47.325623101-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 57, index: 26
+2026-11-11T16:46:47.325751463-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T16:46:48.412585013-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T17:22:21.196818250-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T17:22:38.077389921-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T17:22:40.051641007-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T17:22:40.651524466-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T17:22:40.691558553-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T17:22:40.731881981-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T17:22:40.770862276-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T17:22:40.811416799-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T17:22:40.852268275-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T17:22:45.665169288-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-11T18:34:41.281550872-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-11T18:34:41.281712029-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T12:47:16.403938181-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-12T12:47:16.404436079-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-12T12:47:16.404454167-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-12T12:47:16.409606843-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T12:47:19.270358851-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-12T12:47:19.270534076-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T12:47:19.277911142-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T12:47:19.279096585-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T12:47:19.279117746-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T12:47:19.376004819-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-12T12:47:19.376150852-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T12:47:19.377332733-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T12:47:19.377545741-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T12:47:19.377578356-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T12:47:22.902742479-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T12:47:22.933491852-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T12:47:22.933598283-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T12:47:22.933613927-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:41:40.727252504-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:41:40.758413714-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:41:40.758547735-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:41:40.758564846-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:42:22.128230007-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:42:22.129183310-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:42:22.129307833-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:42:22.129322709-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:42:36.962580394-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:42:36.963559677-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:42:36.963683920-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:42:36.963699355-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:49:10.879424985-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:49:10.883676363-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:49:10.883765896-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:49:10.883777839-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:50:22.245498561-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:50:22.246525962-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:50:22.246621432-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:50:22.246637704-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:50:55.837535860-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-12T21:50:55.837713950-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:50:55.868352307-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:50:55.868441491-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:50:55.868457554-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:50:55.996080595-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-12T21:50:55.996205048-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:50:55.997370661-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:50:55.997486244-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:50:55.997506707-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:50:56.377885650-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-12T21:50:56.378040762-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:50:56.379135767-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:50:56.379206863-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:50:56.379221111-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:56:52.353854076-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:56:52.354867160-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:56:52.354928688-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:56:52.354941957-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:57:10.069542721-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:10.070908631-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:10.070992159-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:57:10.071007314-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:57:24.038376446-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:24.039566991-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:24.039701291-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:57:24.039718961-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:57:35.980455793-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:35.981515110-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:35.981655906-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:57:35.981677276-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:57:36.580143947-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:36.581227080-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:36.581300969-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:57:36.581313959-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:57:36.620827032-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:36.622021907-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:36.622098171-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:57:36.622111580-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:57:36.660523571-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:36.661503342-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:36.661572064-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:57:36.661585822-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:57:36.699739409-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:36.700835043-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:36.700938404-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:57:36.700951325-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:57:36.740556934-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:36.741508140-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:57:36.741618207-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:57:36.741636435-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:58:08.771030513-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:58:08.772081240-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:58:08.772160996-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:58:08.772174266-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:58:43.138496830-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:58:43.139619002-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:58:43.139719221-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:58:43.139736960-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:58:49.950907342-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:58:49.952086014-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:58:49.952182322-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:58:49.952199432-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:58:57.248219005-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:58:57.249413810-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:58:57.249507604-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:58:57.249536447-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:59:04.014904384-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:59:04.016065876-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:59:04.016158901-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:59:04.016171821-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:59:12.143254743-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:59:12.144256722-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:59:12.144339272-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:59:12.144348351-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:59:19.052877763-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:59:19.054096383-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:59:19.054194716-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:59:19.054212246-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:59:38.555883361-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:59:38.557073906-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:59:38.557180131-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:59:38.557201292-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-12T21:59:43.882011851-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:59:43.883120684-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-12T21:59:43.883208402-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-12T21:59:43.883224674-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:19:46.740533163-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:19:46.745569740-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:19:46.745668775-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:19:46.745684490-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:23:11.636003161-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:23:11.637242031-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:23:11.637338134-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:23:11.637354198-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:24:05.024224533-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:05.024388873-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:24:05.024404029-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:24:05.377866652-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:05.379181231-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:05.379283621-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:24:05.379299056-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:24:05.977077587-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:05.978164618-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:05.978260442-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:24:05.978273224-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:24:06.017621192-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.018664921-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.018760396-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:24:06.018773876-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:24:06.057867687-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.058963239-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.059044676-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:24:06.059057666-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:24:06.097424834-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.098607690-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.098684517-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:24:06.098699254-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:24:06.137731953-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.138969635-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.139147524-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:24:06.139167150-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:24:06.178456311-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.179490890-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.179579381-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:24:06.179592162-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:24:06.218225501-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.219267693-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.219351295-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:24:06.219365403-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:24:06.258813386-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.259961949-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:06.260049183-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:24:06.260061754-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:24:07.284804859-03:00 [ERROR] todotxt_tui::layout::widget::widget_list: len: 10, index: 0
+2026-11-13T01:24:07.284971015-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:07.286147375-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-13T01:24:07.286244736-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-13T01:24:07.286258705-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-13T01:54:07.584464429-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-13T01:54:07.584700563-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-13T01:54:07.584716356-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-13T01:54:07.590750302-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-17T13:57:38.385480441-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-17T13:57:38.385866114-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-17T13:57:38.385881756-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-17T13:57:38.390392446-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-17T13:58:01.870585864-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:24:56.117300187-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:25:30.231483839-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:25:46.129855585-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:26:14.842905128-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:27:09.610091072-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:27:42.081071135-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-17T14:27:42.156308692-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-17T14:27:42.296419893-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-17T14:27:42.400185080-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-17T14:27:42.479589057-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-17T14:27:42.579895672-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-17T14:27:42.779835278-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-17T14:27:43.192387032-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-17T14:27:43.293309307-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-17T14:27:43.511112597-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-17T14:27:43.588817113-03:00 [WARN] todotxt_tui::todo: Layout::get_actual_index is None
+2026-11-17T14:27:46.418282736-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-17T14:27:46.418391340-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-17T14:27:46.418411734-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-17T14:27:46.424847318-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:27:58.338271228-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-17T14:27:58.338414334-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-17T14:27:58.338455261-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-17T14:27:58.344813394-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:46.246997780-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-11-17T14:28:46.247191018-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:52.376346514-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-17T14:28:52.376522432-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:52.568627251-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-17T14:28:52.568819999-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:52.755526172-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-17T14:28:52.755669686-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:52.956918066-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-17T14:28:52.957096428-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:53.150538309-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-17T14:28:53.150681613-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:53.337165897-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-17T14:28:53.337299564-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:53.474817018-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-17T14:28:53.475005507-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:53.666294059-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-17T14:28:53.666436106-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:54.022900619-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-17T14:28:54.023067179-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:54.246767580-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-17T14:28:54.246918427-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:54.467298517-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-17T14:28:54.467432953-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:28:59.300877289-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 2.
+2026-11-17T14:28:59.301034212-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:02.990495412-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-11-17T14:29:02.991277444-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:10.483289888-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.083450664-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.123169366-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.163692659-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.203534553-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.242840519-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.283642740-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.323534149-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.362708263-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.403900943-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.443147477-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.483450784-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.523218162-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.563777770-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.603223619-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.643783018-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.683174115-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.724044009-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.763662146-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.803478200-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.843111980-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.884071405-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.922896753-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:11.963568030-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.003401614-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.043011870-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.083390681-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.123153320-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.163570332-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.203551422-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.243858021-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.283659630-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.323180983-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.363919873-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.403563301-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.443144015-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.483745536-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.523013171-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.563613016-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.603176202-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.643820113-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.683457047-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.722904163-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.763455261-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.803392284-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.842876134-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:12.883717196-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:29:39.157252496-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-17T14:29:39.157372127-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:30:21.352023289-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:48:30.572144917-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-17T14:48:30.572259810-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-17T14:48:30.572279436-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-17T14:48:30.578610037-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-17T14:58:22.452043288-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 3.
+2026-11-17T14:58:22.452220618-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T15:00:01.313023788-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 3.
+2026-11-17T15:00:01.313251126-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T15:07:39.755443009-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T15:07:48.091321331-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T15:08:03.310159641-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T15:46:27.086949610-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-17T15:46:27.087012328-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-17T15:46:27.087025667-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-17T15:46:27.090774151-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-17T15:46:57.982394978-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T15:50:15.096957576-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-17T15:50:15.097075050-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-17T15:50:15.097090624-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-17T15:51:51.604742736-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-17T15:51:51.604849803-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-17T15:51:51.604865518-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-17T15:52:54.939112643-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-17T15:52:54.939194079-03:00 [INFO] todotxt_tui::file_worker: Todo list updated from file.
+2026-11-17T15:52:54.939208187-03:00 [INFO] todotxt_tui::file_worker: File Worker: Todo list is actual.
+2026-11-17T15:58:29.478178006-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T16:00:59.260729841-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 31.
+2026-11-17T16:00:59.261223002-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T16:02:52.751057759-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 26.
+2026-11-17T16:02:52.751197444-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T16:05:43.969445584-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T16:05:53.013412777-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T16:08:12.733074179-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T16:08:20.375404620-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T16:08:42.129561807-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-17T16:10:23.774036824-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-11-17T16:10:23.774186217-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-18T18:54:41.933492-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-18T18:54:47.946018785-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-18T22:51:49.072549916-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 1.
+2026-11-18T22:51:49.075834511-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-19T10:47:06.493153781-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-19T10:47:06.493523535-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-19T10:47:06.493540088-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-19T10:47:06.497854344-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-19T11:08:41.701993409-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-19T11:09:09.178977512-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-19T11:09:27.869563020-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-19T11:09:53.231992402-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-19T11:10:12.077322632-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-19T11:10:33.903731423-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-19T11:10:39.963704509-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-20T18:24:48.918339604-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-20T18:24:48.923811619-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-20T20:47:08.898287870-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-20T20:47:08.898745049-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-20T20:47:08.898760331-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-20T20:47:08.903368831-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-21T00:18:45.510065876-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-21T00:19:13.540241395-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-21T00:19:13.540369059-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-21T00:19:13.540400852-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-21T00:19:13.546671752-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-21T14:16:33.286151578-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-21T14:16:33.287003804-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-21T14:16:33.287112898-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-21T14:16:33.292711728-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-21T14:25:17.848042842-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-21T14:25:22.802291120-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-21T14:25:26.712513218-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-21T14:25:34.348447619-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-21T14:25:38.088420478-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-21T14:25:43.486208800-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-21T16:07:48.460573415-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-21T16:10:43.950054422-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-21T16:35:23.198179777-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-21T16:35:23.198988609-03:00 [INFO] todotxt_tui::layout::widget::state_categories: TextStyle { bg: Some(Color(DarkGray)), fg: None, modifier: None }
+2026-11-21T16:35:23.199110691-03:00 [INFO] todotxt_tui::file_worker: Init file worker: file: "/home/ookami/Media/Documents/todo.txt", archive: None
+2026-11-21T16:35:23.204675086-03:00 [INFO] todotxt_tui::file_worker: Load tasks from /home/ookami/Media/Documents/todo.txt
+2026-11-22T14:40:37.348452869-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
+2026-11-22T14:40:44.947967398-03:00 [INFO] todotxt_tui::layout::widget::state_list: Remove task with index 0.
+2026-11-22T14:40:44.948084488-03:00 [INFO] todotxt_tui::file_worker: Saving todo tasks to /home/ookami/Media/Documents/todo.txt
