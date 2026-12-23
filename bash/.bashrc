@@ -8,7 +8,10 @@ alias l='eza -l --color=always --group-directories-first --icons'
 alias v='nvim'
 alias wget='wget -c'
 alias fetch='fastfetch --file-raw ~/dotfiles/fastfetch/.config/fastfetch/lucario'
-alias ai='docker exec -it ollama ollama'
+alias ai='llama-server --models-dir ./aiModels --models-max 1 --sleep-idle-seconds 300 --host 0.0.0.0 --port 11434 -ngl 99 -c 8192 -np 1 -fa on -ctk q8_0 -ctv q8_0 -cram 512 -ctxcp 4 -lzm on --no-mmproj --poll 0 --threads-http 2 -rea off --jinja --n-gpu-layers -1'
+alias assistant='llama-server -m ./gemma-4-E4B-it-Q4_K_M.gguf --models-max 1 --sleep-idle-seconds 300 --host 0.0.0.0 --port 11434 -ngl 99 -c 8192 -np 1 -fa on -ctk q8_0 -ctv q8_0 -cram 512 -ctxcp 4 -lzm on --no-mmproj --poll 0 --threads-http 2 -rea off --jinja --n-gpu-layers -1'
+alias todo='tuxedo ~/Media/Documents/todo.txt'
+alias f='fuck'
 
 HISTSIZE=10000
 SAVEHIST=20000
@@ -32,15 +35,7 @@ export PATH="$HOME/bin:$HOME/.local/bin:$HOME/.cargo/bin:$PATH"
 export TERM="foot"
 export __GL_THREADED_OPTIMIZATIONS=0
 
-function c() {
-	local file=$1
-	shift
-	local -a flags=(\
-      -Wall -Wextra -Wpedantic -Werror -Wstrict-prototypes \
-      -Wold-style-definition -Wshadow -Wconversion -Wundef -Wwrite-strings \
-      -Wformat=2 -std=c89)
-	command musl-gcc "$file" "${flags[@]}" "$@"
-}
+eval "$(thefuck --alias)"
 
 function lf()
 {

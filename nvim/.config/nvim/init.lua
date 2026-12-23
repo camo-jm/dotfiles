@@ -2,7 +2,7 @@ vim.g.mapleader = ' ' -- welcome to my quite compact nvim config!
 PLUGINS = true
 
 vim.cmd('filetype plugin indent on')
-vim.cmd('set tgc cul cuc nowrap nu sb scs spr sta vb list et sts=4 cc=80 ts=4 sw=2 so=10 siso=10 path+=** icm')
+vim.cmd('set tgc cul cuc nowrap nu sb scs spr sta vb list et sts=4 cc=80 ts=4 sw=4 so=10 siso=10 path+=** icm')
 
 vim.diagnostic.config({ virtual_text = true, signs = true, severity_sort = true })
 
